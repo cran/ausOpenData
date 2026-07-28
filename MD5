@@ -1,0 +1,17 @@
+8e6248e2009e6ec95a40becf2fac94bf *DESCRIPTION
+b45030ef4352900229aa4d9b33179141 *LICENSE
+5b82b144fab4d643d75d1358500e4992 *NAMESPACE
+96077529b9f1496e182abb7f070a8d9c *NEWS.md
+200efb6bf8d25c7575ae924175d726b2 *R/aus_any_dataset.R
+4dc7f9e883900c37f1a156e088a2ee15 *R/aus_list_datasets.R
+6fea926af8506bf4fd1c58fbf5eeafe9 *R/aus_pull_dataset.R
+0a42c280f2e0a130f45775cb3f30a0f9 *R/utils_request.R
+a364187539d53d6f20ba62f4a61d0804 *README.md
+f247dd97b5abccafaae71f40ccaca4e4 *build/vignette.rds
+abe17cef284d19aa857c550a31dda6c5 *inst/doc/getting-started.R
+cd295c623a56d75d265ac34091cfd78e *inst/doc/getting-started.Rmd
+68f02e53090926fe8072e7968ef21b1c *inst/doc/getting-started.html
+3cf01d8a5d2cd6262e01fbf1b6e2d9b4 *man/aus_any_dataset.Rd
+7c31dc402c1c36da264a8ec95144143c *man/aus_list_datasets.Rd
+6156770cc46e050eed653d2be9ebe63e *man/aus_pull_dataset.Rd
+cd295c623a56d75d265ac34091cfd78e *vignettes/getting-started.Rmd
